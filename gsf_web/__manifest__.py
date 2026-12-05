@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'GSF — Webbplats',
-    'version': '19.0.1.0.0',
+    'version': '19.0.1.1.0',
     'summary': 'Startsida och styrelselista för Guldboda Samfällighetsförening',
     'author': 'Arvas International AB',
     'website': 'https://github.com/FredrikArvas/guldboda_samfallighet/tree/19.0/gsf_web',

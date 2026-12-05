@@ -289,11 +289,12 @@
       </field>
     </record>
 
+    <!-- URL /jubileum hanteras av gsf_jubileum-modulens controller-route -->
     <record id="page_gsf_jubileum" model="website.page">
       <field name="view_id" ref="view_gsf_jubileum"/>
-      <field name="url">/jubileum</field>
+      <field name="url">/jubileum-info</field>
       <field name="website_id" ref="website.default_website"/>
-      <field name="is_published" eval="True"/>
+      <field name="is_published" eval="False"/>
     </record>
 
   </data>
